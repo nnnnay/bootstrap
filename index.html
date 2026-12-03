@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>El misterio de la casa de piedra</title>
+  <link rel="stylesheet" href="https://unpkg.com/papercss@1.9.2/dist/paper.min.css" />
+  <link rel="stylesheet" href="./estilos.css" />
+</head>
+<body>
+  <nav class="border split-nav">
+    <div class="nav-brand">
+      <h3><a href="#inicio">Casa de Piedra</a></h3>
+    </div>
+    <div class="collapsible">
+      <input id="menu-principal" type="checkbox" name="menu-principal" />
+      <label for="menu-principal">Menú</label>
+      <div class="collapsible-body">
+        <ul class="inline">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#proceso">Proceso</a></li>
+          <li><a href="#integrantes">Integrantes</a></li>
+          <li><a href="#bloque-aventura">Aventura</a></li>
+          <li><a href="#bloque-juego">Juego</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="paper container">
+    <section id="inicio">
+      <h1>El misterio de la casa de piedra.</h1>
+      <p>
+        En este trabajo se realizó una aventura gráfica y videojuego sobre la obra de "El misterio
+        de la casa de piedra" del autor Edward Packard, de la colección de Elige tu propia
+        aventura. En esta aventura, nuestro protagonista está pasando sus vacaciones en el pueblo
+        costero de Dark Harbor, en Maine, visitando a sus dos primos. Durante una recorrida se
+        topan con la mansión de piedra llamada Chimney Rock (La Casa de Piedra); una casa que el
+        pueblo evita porque dicen que está embrujada. En ese momento su prima lo reta a entrar, y
+        como el se niega, ella entra sola. Tras unos largos minutos en los que ella no sale, él
+        decide entrar a buscarla totalmente solo.
+      </p>
+      <div class="row">
+        <a class="paper-btn btn-primary" href="#bloque-aventura">Ir a la Aventura</a>
+        <a class="paper-btn btn-secondary" href="#bloque-juego">Ir al Juego</a>
+      </div>
+    </section>
+
+    <hr />
+
+    <section id="proceso">
+      <h2>Proceso de producción:</h2>
+
+      <p>
+        Empezamos con la lectura del libro en el cual nos basamos para hacer nuestra experiencia
+        interactiva. Tras unas leídas, se eligieron y modificaron ligeramente algunos caminos para
+        implementar en la historia, ya que el libro incluye 36 finales distintos y, por ende,
+        varios desenlaces. Tras definir la historia, hice un diagrama de flujo que contenía tanto
+        las pantallas con historia, las que contenían las diferentes decisiones y los finales.
+      </p>
+      <p>
+        <a
+          class="paper-btn"
+          href="https://drive.google.com/drive/u/0/folders/1qn02Wj6Z5fKfmmeh8xU_KSMM7f1qqo6u"
+          target="_blank"
+          rel="noopener"
+        >
+          Diagrama de flujo
+        </a>
+      </p>
+
+      <hr />
+
+      <div class="row fila-centrada">
+        <div class="col-7 col-md-12">
+          <p>
+            Una vez definida la historia, comencé a crear el diseño de la portada. Para esto,
+            utilicé sprites de diversas páginas y, tras conseguir el contenido que quería usar,
+            utilicé la aplicación IbisPaint para poder diseñarla.
+          </p>
+        </div>
+        <div class="col-5 col-md-12">
+          <div class="card">
+            <img
+              src="./img/portada.png"
+              alt="Portada de la experiencia El misterio de la casa de piedra"
+            />
+            <div class="card-body">
+              <h4 class="card-title">Portada de la experiencia</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <hr />
+
+      <div id="bloque-aventura">
+        <p>
+          Una vez realizados el diagrama de flujo y la pantalla principal, comenzamos con el
+          código, y tras terminarlo, las ilustraciones de cada pantalla. Las ilustraciones se
+          hicieron con un estilo semi realista combinado con pixelart. Un detalle es que opté por
+          una estructura específica para los botones de decisión y los textos, siguiendo la
+          estructura de los juegos de novelas visuales.
+        </p>
+        <p>
+          <a
+            class="paper-btn"
+            href="https://drive.google.com/drive/u/0/folders/1jQ17mbUrtOytLCm84CPu6XB80rltQxb-"
+            target="_blank"
+            rel="noopener"
+          >
+            Ver ilustraciones
+          </a>
+        </p>
+        <iframe
+          src="./tpfinalparte1/index.html"
+          class="marco-p5"
+          loading="lazy"
+          title="Aventura interactiva en p5.js"
+        ></iframe>
+      </div>
+
+      <hr />
+
+      <div id="bloque-juego">
+        <p>
+          En cuanto al juego, la pantalla en la que me basé para definir la jugabilidad fue la ocho
+          que, como se muestra en el diagrama de flujo, el protagonista se encuentra con un
+          contrabandista que le impide el paso, por lo que él lo debe distraer lanzando un objeto
+          para aprovechar y correr hacia la dirección contraria. La primera opción fue que la
+          jugabilidad sea sobre atravesar puertas continuas por pasillos; si ibas a la correcta,
+          seguías adelante, si no, te atrapaba un contrabandista. Sin embargo, terminé por decidir
+          que sería un juego al estilo sigilo; nuestro protagonista iba a tener dos enemigos en un
+          pasillo que hacían un patrullaje de arriba hacia abajo a una velocidad alta, y debía tirar
+          una botella hacia la zona de su patrullaje para que ellos vayan hacia ella y nuestro
+          protagonista pudiera pasar, hasta cruzar el pasillo.
+        </p>
+        <iframe
+          src="./tpfinalparte2/index.html"
+          class="marco-p5"
+          loading="lazy"
+          title="Videojuego en p5.js"
+        ></iframe>
+      </div>
+    </section>
+
+    <hr />
+
+    <section id="integrantes">
+      <h2>Integrantes.</h2>
+      <p>Nahiara Melgar.</p>
+    </section>
+  </main>
+</body>
+</html>

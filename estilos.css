@@ -1,0 +1,148 @@
+:root {
+  --fondo-pagina: #151310;
+  --superficie-hoja: #d8d8d8;
+  --superficie-suave: #f3eee4;
+  --tinta-principal: #1f1d1a;
+  --tinta-secundaria: #4a453e;
+  --acento-misterio: #1c3c5f;
+  --acento-misterio-hover: #121b2a;
+  --borde-piedra: #c8bfb0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--fondo-pagina);
+  color: var(--tinta-principal);
+  font-size: 1.02rem;
+  line-height: 1.65;
+}
+
+nav.border.split-nav {
+  background-color: var(--superficie-hoja);
+  border-bottom: 2px solid var(--borde-piedra);
+  box-shadow: 0 2px 8px rgba(31, 29, 26, 0.06);
+}
+
+.nav-brand h3 a {
+  color: var(--acento-misterio);
+  text-decoration: none;
+}
+
+.nav-brand h3 a:hover {
+  color: var(--acento-misterio-hover);
+}
+
+main.paper.container {
+  background-color: var(--superficie-hoja);
+  margin-top: 1.75rem;
+  margin-bottom: 2.5rem;
+  padding-top: 1.5rem;
+  padding-bottom: 2rem;
+  box-shadow: 0 8px 24px rgba(31, 29, 26, 0.08);
+}
+
+h1, h2, h3, h4 {
+  color: var(--tinta-principal);
+  letter-spacing: -0.01em;
+}
+
+#inicio h1 {
+  color: var(--acento-misterio);
+  margin-bottom: 0.75rem;
+}
+
+section h2 {
+  border-left: 4px solid var(--acento-misterio);
+  padding-left: 0.75rem;
+  margin-bottom: 1.1rem;
+}
+
+p {
+  color: var(--tinta-secundaria);
+  max-width: 72ch;
+}
+
+hr {
+  border-color: var(--borde-piedra);
+  margin: 2rem 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.card {
+  background-color: var(--superficie-suave);
+  border-color: var(--borde-piedra);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(31, 29, 26, 0.1);
+}
+
+.card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.card-title {
+  margin: 0;
+  color: var(--tinta-principal);
+}
+
+.fila-centrada {
+  align-items: center;
+}
+
+.paper-btn {
+  transition: transform 0.15s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  margin-right: 0.4rem;
+  margin-bottom: 0.4rem;
+}
+
+.paper-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(31, 29, 26, 0.12);
+}
+
+.paper-btn.btn-primary {
+  background-color: var(--acento-misterio);
+  border-color: var(--acento-misterio);
+  color: #ffffff;
+}
+
+.paper-btn.btn-primary:hover {
+  background-color: var(--acento-misterio-hover);
+  border-color: var(--acento-misterio-hover);
+}
+
+#bloque-aventura,
+#bloque-juego {
+  background-color: var(--superficie-suave);
+  border: 1px solid var(--borde-piedra);
+  border-radius: 6px;
+  padding: 1.25rem;
+  margin-top: 1rem;
+}
+
+.marco-p5 {
+  width: 100%;
+  height: 560px;
+  border: none;
+  background-color: transparent;
+  display: block;
+  margin-top: 0.9rem;
+}
+
+#integrantes p {
+  font-weight: 600;
+  color: var(--tinta-principal);
+}
